@@ -50,7 +50,8 @@ Net_Cash = SUM('Data'[Cash Inflows]) - SUM('Data'[Cash Outflows])
 ## Dashboard 
 
 
-<img width="1122" height="788" alt="Finance_Dashboard_Screenshot" src="https://github.com/user-attachments/assets/fe3d4301-bf4a-4a21-99d3-a6cefcb3495e" />
+<img width="1122" height="788" alt="Finance_Dashboard_Screenshot" src="https://github.com/user-attachments/assets/0e1be899-2bd2-4579-b9d3-4c3e40c0b1af" />
+
 
 
 
